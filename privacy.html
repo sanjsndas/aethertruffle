@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Aether Truffle Bites | Privacy Policy – Your Data & Chocolate Magic</title>
+  <meta name="description" content="Privacy policy of Aether Truffle Bites – how we collect, use, and protect your personal information when you order truffles, contact our atelier, or browse our enchanted patisserie.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://www.aethertrufflebites.com/privacy.html">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #fff5f5 0%, #ffe4e6 100%);
+      font-family: 'Segoe UI', 'Poppins', 'Roboto', system-ui, -apple-system, 'Inter', sans-serif;
+      color: #4a0e1c;
+      line-height: 1.6;
+    }
+
+    :root {
+      --deep-rose: #b41e42;
+      --cherry-red: #d93b5c;
+      --soft-pink: #ffb7c5;
+      --pale-blush: #ffe2e6;
+      --dark-velvet: #7a1f3a;
+      --glass-white: rgba(255, 245, 245, 0.96);
+    }
+
+    .site-header {
+      background: linear-gradient(120deg, #a31534, #d43f61);
+      box-shadow: 0 8px 22px rgba(180, 30, 66, 0.25);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+
+    .logo a {
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #ffe2e2, #fff0f0);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #fff0f2;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s;
+      font-size: 1.05rem;
+      padding: 0.5rem 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      border-bottom-color: #ffbfcc;
+      color: white;
+    }
+
+    .page-header {
+      background: radial-gradient(circle at 20% 80%, #ffd9df, #ffc0cc);
+      border-radius: 2.5rem;
+      margin: 2rem 0 1.5rem;
+      padding: 2rem 2rem;
+      text-align: center;
+    }
+
+    .page-header h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: #7a1e39;
+      letter-spacing: -0.02em;
+    }
+
+    .page-header p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: 0.5rem auto 0;
+      color: #4e1a2a;
+    }
+
+    .policy-card {
+      background: var(--glass-white);
+      backdrop-filter: blur(2px);
+      border-radius: 2rem;
+      padding: 2.5rem;
+      margin: 1.5rem 0 2.5rem;
+      box-shadow: 0 12px 28px rgba(158, 30, 60, 0.08);
+      border: 1px solid rgba(219, 112, 147, 0.3);
+    }
+
+    .policy-card h2 {
+      font-size: 1.8rem;
+      margin: 1.5rem 0 1rem;
+      color: #a51c3e;
+      border-left: 6px solid #e86f8f;
+      padding-left: 1rem;
+    }
+
+    .policy-card h2:first-of-type {
+      margin-top: 0;
+    }
+
+    .policy-card h3 {
+      font-size: 1.3rem;
+      margin: 1.2rem 0 0.5rem;
+      color: #b41e42;
+    }
+
+    .policy-card p, .policy-card li {
+      margin-bottom: 0.9rem;
+      color: #2d0f1a;
+    }
+
+    .policy-card ul, .policy-card ol {
+      margin: 0.8rem 0 1rem 2rem;
+    }
+
+    .policy-card a {
+      color: #b41e42;
+      text-decoration: none;
+      border-bottom: 1px dotted #e68a9e;
+    }
+
+    .policy-card a:hover {
+      color: #7a1f3a;
+      border-bottom: 1px solid #b41e42;
+    }
+
+    .last-updated {
+      font-style: italic;
+      background: #feedf2;
+      padding: 0.6rem 1rem;
+      border-radius: 3rem;
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .footer {
+      background: #2e0b15;
+      margin-top: 3rem;
+      padding: 2rem 0;
+      color: #ffcdd9;
+      border-top-left-radius: 2rem;
+      border-top-right-radius: 2rem;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .footer a {
+      color: #ffb7c5;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+      color: white;
+    }
+
+    @media (max-width: 850px) {
+      .nav-links {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 0.5rem;
+      }
+      .page-header h1 {
+        font-size: 2rem;
+      }
+      .policy-card {
+        padding: 1.5rem;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <div class="logo"><a href="/">🍫 Aether Truffle Bites</a></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html" class="active">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="page-header">
+      <h1>🔒 Privacy & Data Promise</h1>
+      <p>Your trust is the sweetest ingredient. How we handle your information at Aether Truffle Bites — transparently, respectfully, and with the same care we give to every ruby chocolate creation.</p>
+    </div>
+
+    <div class="policy-card">
+      <div class="last-updated">📅 Last updated: 15 April 2025</div>
+      
+      <h2>1. Who we are</h2>
+      <p>Aether Truffle Bites (referred to as “we”, “us”, “our”, “the Atelier”) is a luxury patisserie brand operating from 789 Chocolatiers' Lane, London W1A 2BT, United Kingdom. Our website address is <a href="https://www.aethertrufflebites.com">https://www.aethertrufflebites.com</a>. For any privacy-related questions, you can reach our Data Protection Lead at <a href="mailto:privacy@aethertrufflebites.com">privacy@aethertrufflebites.com</a> or call +44 (0)20 7946 0138.</p>
+
+      <h2>2. What personal data we collect and why</h2>
+      <p>We collect information to process orders, respond to inquiries, improve our magical confections, and comply with legal obligations. The categories include:</p>
+      <ul>
+        <li><strong>Identity & Contact Data</strong>: name, email address, phone number, billing/shipping address (when you place an order), and any details you voluntarily share via our contact form, email, or phone.</li>
+        <li><strong>Order & Financial Data</strong>: purchase history, preferred truffle selections, and payment information (we use PCI-DSS compliant third-party processors; we do not store full credit card numbers).</li>
+        <li><strong>Communication Data</strong>: your messages to hello@, partners@, press@, or any social media DMs, as well as notes from phone conversations.</li>
+        <li><strong>Technical Data</strong>: IP address, browser type, approximate geolocation (country/city level), referring pages, and session behaviour when you browse our site (collected via cookies – see our <a href="cookies.html">Cookies Policy</a>).</li>
+        <li><strong>Marketing Preferences</strong>: whether you subscribe to our “Ruby Letters” newsletter and any preferences regarding truffle launches or events.</li>
+      </ul>
+      
+      <h3>Why we process your data (lawful bases under UK GDPR)</h3>
+      <ul>
+        <li><strong>Contractual necessity</strong>: to fulfil your truffle orders, provide shipping updates, and handle returns or exchanges.</li>
+        <li><strong>Legitimate interests</strong>: to improve our products, prevent fraud, respond to customer service requests, and send non-promotional service messages (e.g., order confirmations).</li>
+        <li><strong>Consent</strong>: for marketing emails, optional cookies, and any special data processing (e.g., storing dietary notes for bespoke wedding truffles). You can withdraw consent anytime.</li>
+        <li><strong>Legal obligation</strong>: to comply with tax, food safety records, or court orders.</li>
+      </ul>
+
+      <h2>3. How we collect your information</h2>
+      <ul>
+        <li><strong>Direct interactions</strong>: when you fill out the contact form, place an order via phone/email, sign up for a tasting event, or visit our physical atelier (we may ask for basic contact details for reservations).</li>
+        <li><strong>Automated technologies</strong>: via cookies, log files, and analytics providers (like Fathom or Google Analytics anonymized).</li>
+        <li><strong>Third-party sources</strong>: if you purchase via our partners (e.g., a gift order placed by a friend), we only receive necessary shipping details, not payment data.</li>
+      </ul>
+
+      <h2>4. Sharing your data – we keep secrets safe</h2>
+      <p>We never sell your personal information. Limited sharing occurs only with trusted services that help us run the atelier:</p>
+      <ul>
+        <li><strong>Shipping carriers</strong> (Royal Mail, DHL, temperature-controlled couriers) – to deliver your truffles.</li>
+        <li><strong>Payment processors</strong> (Stripe, PayPal) – they handle card data; we only see transaction status and last 4 digits.</li>
+        <li><strong>Email & CRM platforms</strong> (e.g., Mailchimp, HubSpot) – to manage our newsletter and support tickets.</li>
+        <li><strong>Legal & regulatory authorities</strong> – if required by law or to protect our rights.</li>
+      </ul>
+      <p>All recipients are contractually bound to protect your data and only use it for the specified purposes.</p>
+
+      <h2>5. International transfers</h2>
+      <p>We ship truffles worldwide. If you are located outside the UK, your order data may be transferred to the UK or to our secure servers located in the European Economic Area (EEA). For countries without adequacy decisions, we implement Standard Contractual Clauses (SCCs) to ensure an equivalent level of protection.</p>
+
+      <h2>6. Data retention – how long we keep your (sweet) footprint</h2>
+      <ul>
+        <li><strong>Order records</strong>: 7 years (for tax and warranty purposes).</li>
+        <li><strong>Contact form inquiries</strong>: 2 years after last interaction, unless you become a customer (then merged with order history).</li>
+        <li><strong>Newsletter subscribers</strong>: until you unsubscribe, plus 30 days after to manage opt-out lists.</li>
+        <li><strong>Analytics logs</strong>: anonymized after 14 months; raw IPs never stored longer than 30 days.</li>
+      </ul>
+      <p>You can request deletion of your data at any time (see Section 9), subject to legal retention requirements.</p>
+
+      <h2>7. Cookies & similar technologies</h2>
+      <p>We use essential cookies (for cart/checkout), functional cookies (remembering preferences like “stay logged in”), and analytics cookies (to see which truffle pages are most popular). Non-essential cookies are only set with your consent. For full details and to manage your preferences, please see our <a href="cookies.html">Cookies Policy</a>.</p>
+
+      <h2>8. Children's privacy</h2>
+      <p>Our website and products are intended for chocolate lovers over the age of 16. We do not knowingly collect data from children under 13. If you believe a child has provided us with personal information, please contact us immediately so we can delete it.</p>
+
+      <h2>9. Your rights – you are the master chocolatier of your data</h2>
+      <p>Under UK and EU data protection laws, you have the following rights (subject to certain conditions):</p>
+      <ul>
+        <li><strong>Right to access</strong> – request a copy of the personal data we hold about you.</li>
+        <li><strong>Right to rectification</strong> – correct incomplete or inaccurate data.</li>
+        <li><strong>Right to erasure (“right to be forgotten”)</strong> – ask us to delete your data where there’s no compelling reason for continued processing.</li>
+        <li><strong>Right to restrict processing</strong> – limit how we use your data while we resolve a dispute.</li>
+        <li><strong>Right to data portability</strong> – receive your data in a structured, machine-readable format.</li>
+        <li><strong>Right to object</strong> – to direct marketing or processing based on legitimate interests.</li>
+        <li><strong>Rights related to automated decision-making</strong> – we do not use purely automated decisions (e.g., credit scoring) that significantly affect you.</li>
+      </ul>
+      <p>To exercise any right, email <a href="mailto:privacy@aethertrufflebites.com">privacy@aethertrufflebites.com</a> or write to our London atelier. We will respond within one calendar month (free of charge, unless the request is manifestly unfounded or excessive).</p>
+
+      <h2>10. Security – we encase your data like a fine praliné</h2>
+      <p>We implement appropriate technical and organisational measures: SSL/TLS encryption for all web forms, access controls restricted to essential staff, regular vulnerability scans, and staff training on data protection. However, no method of transmission over the internet is 100% secure. We will notify you and the ICO within 72 hours in the unlikely event of a personal data breach that poses a risk to your rights.</p>
+
+      <h2>11. Changes to this privacy policy</h2>
+      <p>We may update this policy from time to time (e.g., to reflect new features or legal changes). The “Last updated” date at the top will change. For significant changes, we will notify you by email or via a banner on our website. Continued use of our services after the changes means you accept the revised policy.</p>
+
+      <h2>12. How to complain</h2>
+      <p>If you are not satisfied with our response, you have the right to lodge a complaint with the UK Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" target="_blank" rel="noopener">https://ico.org.uk</a> or by calling 0303 123 1113. We would appreciate the chance to resolve your concern first, so please contact us directly.</p>
+
+      <h2>13. Contact our Data Guardian</h2>
+      <p>For any privacy request, question, or simply to let us know how we can improve, reach out to:<br>
+      📧 <strong>privacy@aethertrufflebites.com</strong><br>
+      📮 Aether Truffle Bites – Data Protection, 789 Chocolatiers' Lane, Bloomsbury, London W1A 2BT, United Kingdom.</p>
+      <p>We promise to treat your privacy with the same reverence we give to single-origin ruby chocolate.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div>📍 <strong>Atelier Aether</strong><br>789 Chocolatiers' Lane, London W1A 2BT, United Kingdom</div>
+    <div>📞 <strong>Reservations & Orders</strong><br>+44 (0)20 7946 0138<br>✨ hello@aethertrufflebites.com</div>
+    <div>© 2025 Aether Truffle Bites — Enchanted contact and recipe sanctuary. All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>
